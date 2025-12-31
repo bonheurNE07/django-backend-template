@@ -1,0 +1,28 @@
+[tool.poetry]
+name = "django-backend-template"
+version = "0.1.0"
+description = ""
+authors = ["Ndeze Bonheur Emmanuel"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.12"
+django = "^6.0"
+djangorestframework = "^3.16.1"
+
+
+[tool.poetry.group.dev.dependencies]
+black = "^25.12.0"
+ruff = "^0.14.10"
+isort = "^7.0.0"
+pre-commit = "^4.5.1"
+
+
+[tool.poetry.group.test.dependencies]
+pytest = "^9.0.2"
+pytest-django = "^4.11.1"
+coverage = "^7.13.1"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
